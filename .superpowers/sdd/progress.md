@@ -1,0 +1,8 @@
+Task 1: complete (types + data model, review clean)
+Task 2: complete (extractor module, review clean - fixed contractTerm pattern)
+Task 3: complete (ContractSummary component, review clean)
+Task 4: complete (TextHighlighter component, review clean - fixed findingId stability)
+Task 5: complete (analyzeContract matchIndex tracking)
+Task 6: complete (App layout restructure)
+Task 7: complete (RiskList click-to-scroll)
+Task 8: complete (i18n keys)

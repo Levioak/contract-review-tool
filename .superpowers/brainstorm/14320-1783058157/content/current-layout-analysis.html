@@ -1,0 +1,73 @@
+<h2>📊 合同财务风险评审工具 — 现状分析</h2>
+<p class="subtitle">分析前的布局概览，我们先了解目前长什么样子</p>
+
+<div class="section">
+  <h3>当前页面结构</h3>
+  <div class="mockup" style="max-width: 100%;">
+    <div class="mockup-header">顶部导航（深色渐变栏）| 标题 · 语言切换 · 使用说明 · 规则管理 · 导出</div>
+    <div style="display: flex; min-height: 400px;">
+      <div class="mockup" style="flex: 35%; margin: 4px;">
+        <div class="mockup-header" style="background: #DBEAFE; color: #1E40AF;">左侧 ~35% — 原文高亮面板</div>
+        <div class="mockup-body" style="font-size: 12px; line-height: 1.6;">
+          <div style="background:#FEE2E2; padding:2px 4px; margin:2px 0; border-radius:2px;">付款条款应在...</div>
+          <div>本合同由甲乙双方...</div>
+          <div>根据《中华人民共和国民法典》...</div>
+          <div style="background:#FEF3C7; padding:2px 4px; margin:2px 0; border-radius:2px;">违约金为合同总金额的...</div>
+          <div>双方约定争议解决方式为...</div>
+          <div style="background:#DBEAFE; padding:2px 4px; margin:2px 0; border-radius:2px;">保密期限为合同终止后...</div>
+        </div>
+      </div>
+      <div class="mockup" style="flex: 65%; margin: 4px;">
+        <div class="mockup-header" style="background: #D1FAE5; color: #065F46;">右侧 ~65% — 评审结果</div>
+        <div class="mockup-body" style="font-size: 11px;">
+          <div style="background:#f5f5f5; padding:4px; margin:2px 0;">📋 合同摘要卡片（甲方/乙方/金额/币种...）</div>
+          <div style="background:#E0E7FF; padding:8px; margin:2px 0;">⚠️ 规则信息条（当前使用：内置规则 · 17个类别）</div>
+          <div style="background:linear-gradient(135deg,#0A1628,#1E293B); color:white; padding:8px; margin:2px 0; border-radius:4px;">
+            🏆 综合评分 72分 · 高风险 5 · 中风险 8 · 低风险 3
+          </div>
+          <div style="background:#f5f5f5; padding:8px; margin:2px 0;">📊 风险类别分布（条形图）</div>
+          <div style="background:#f5f5f5; padding:8px; margin:2px 0;">📈 饼图 · 柱状图 · 雷达图（三图并排）</div>
+          <div style="background:#f5f5f5; padding:8px; margin:2px 0; min-height:60px;">
+            📋 风险明细列表（表格·可排序·可筛选·有分页）
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>我观察到的潜在优化方向</h3>
+  <p class="subtitle">点击你感兴趣的方向，我们可以深入探讨</p>
+
+  <div class="options" data-multiselect>
+    <div class="option" data-choice="layout" onclick="toggleSelect(this)">
+      <div class="letter">A</div>
+      <div class="content">
+        <h3>布局结构优化</h3>
+        <p>右侧内容太长，需要大量滚动。可考虑标签页/折叠面板/固定导航锚点来改善</p>
+      </div>
+    </div>
+    <div class="option" data-choice="content" onclick="toggleSelect(this)">
+      <div class="letter">B</div>
+      <div class="content">
+        <h3>内容功能扩展</h3>
+        <p>补充更多风险类别、合同对比功能、自定义评分权重、批量分析等</p>
+      </div>
+    </div>
+    <div class="option" data-choice="ux" onclick="toggleSelect(this)">
+      <div class="letter">C</div>
+      <div class="content">
+        <h3>交互体验增强</h3>
+        <p>输入引导流程、分析进度可视化、拖拽排序、快捷键、暗色模式等</p>
+      </div>
+    </div>
+    <div class="option" data-choice="report" onclick="toggleSelect(this)">
+      <div class="letter">D</div>
+      <div class="content">
+        <h3>报告与可视化升级</h3>
+        <p>导出报告模板增强、风险趋势图、词云/热力图等更多可视化形式</p>
+      </div>
+    </div>
+  </div>
+</div>
